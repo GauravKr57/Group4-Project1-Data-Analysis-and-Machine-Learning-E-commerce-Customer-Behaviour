@@ -1,0 +1,17 @@
+Age (int): Customer’s age in years. Range: 15–81.
+AnnualIncome (float): Customer’s annual income in USD. Range: 11,966 – 204,178.
+NumberOfPurchases (int): Total purchases made by the customer. Can indicate engagement level.
+TimeSpentOnWebsite (float): Average time (in minutes) spent on the website per visit.
+CustomerTenureYears (float): Duration (in years) since the customer joined the platform.
+LastPurchaseDaysAgo (int): Number of days since the customer’s most recent purchase.
+Gender (categorical: Male/Female): Customer’s gender.
+ProductCategory (categorical: Fashion, Electronics, Furniture, Groceries, Sports, etc.): Most frequently purchased product category.
+PreferredDevice (categorical: Mobile/Desktop/Tablet): Device most often used by the customer.
+Region (categorical: North, South, East, West): Geographic region of the customer.
+ReferralSource (categorical: Organic, Paid Ads, Referral, Social Media, Email): How the customer discovered the platform.
+CustomerSegment (categorical: Regular, Premium, VIP): Business-defined customer classification.
+LoyaltyProgram (binary: 0/1): Whether the customer is enrolled in a loyalty program.
+DiscountsAvailed (int): Number of discounts/coupons redeemed by the customer.
+SessionCount (int): Number of sessions/visits recorded for the customer.
+CustomerSatisfaction (int: 1–5): Customer satisfaction rating (1 = very dissatisfied, 5 = very satisfied).
+PurchaseStatus (target variable, binary: 0/1): Purchase successful or not
